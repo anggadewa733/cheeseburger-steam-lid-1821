@@ -26,6 +26,9 @@ LINE = (
 
 
 def main() -> None:
+    # 148 of 160 characters: recipe archetype at 92.5% of cap, every
+    # format slot filled (bun, patty weight/time, cheese, toppings).
+    assert len(LINE) == 148, len(LINE)
     assert len(LINE) <= 160, len(LINE)
     output_path = os.environ.get("OUTPUT_PATH", "/output/entry.txt")
     directory = os.path.dirname(output_path)
